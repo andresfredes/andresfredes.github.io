@@ -1,4 +1,4 @@
-FROM ruby:3.4
+FROM docker.io/library/ruby:3.4
 
 RUN gem update bundler
 
