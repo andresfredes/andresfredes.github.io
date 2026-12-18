@@ -1,3 +1,7 @@
+845d889248e55aa01f05ca0f11797d76efe93bcb|Fri Dec 18 07:32:19 2026 +0000|post: books read in 2026
+ _posts/books/2026-12-18-books-2026.markdown | 48 +++++++++++++++++++++++++++++
+ 1 file changed, 48 insertions(+)
+
 0831f6f2a0058735fed527f4740ac41a6e5fe784|Thu Nov 26 15:30:44 2026 +1030|Merge branch 'master' of github.com:andresfredes/andresfredes.github.io
 99a15aad6963838600497e514f6fbe2067c26a10|Thu Nov 26 15:13:52 2026 +1030|post: draft updates
  _drafts/advertising.markdown | 14 ++++++++++++++
