@@ -1,3 +1,7 @@
+8c0a7e3740812e20e339eafc3408aa9a64a67a16|Fri Dec 18 07:36:42 2026 +0000|code: dockerfile update base image to be more explicit
+ .devcontainer/Dockerfile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
 845d889248e55aa01f05ca0f11797d76efe93bcb|Fri Dec 18 07:32:19 2026 +0000|post: books read in 2026
  _posts/books/2026-12-18-books-2026.markdown | 48 +++++++++++++++++++++++++++++
  1 file changed, 48 insertions(+)
