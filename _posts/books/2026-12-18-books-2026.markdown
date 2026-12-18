@@ -1,0 +1,48 @@
+---
+layout: post
+title:  "2026 - A summary in books"
+tags: books librarything reading
+excerpt_separator: <!--more-->
+links:
+    - link:
+        title: LibraryThing
+        url: https://librarything.com
+    - link:
+        title: Hybrid Calisthenics
+        url: https://www.youtube.com/@HybridCalisthenics
+---
+
+### So many books; so little time
+
+<!--more-->
+
+My reading habits have changed markedly a few times over the last decade or so. I had a string of a few years where I didn't read much at all by my personal standard, noting only a single digit number of books read. This contrasts with a couple of notable years where I made it into triple digits as part of a personal challenge. That said, my "default" state seems to be that I read around 50 books in a year, including:
+- 10-20% Non-Fiction
+- ~10% Re-reads
+- 10-50% Ebooks
+This year, much like [2024](/2025/07/04/books-2024.html) and [2025](/2025/12/17/books-2025.html) before it, I have continued this trend.
+
+It has been interesting seeing my reading habit stay steady even as some large changes have taken place in my lifestyle around it. Reading is a wonderful thing, so I am glad this has been the case.
+
+## Some of the year's standouts:
+### The Infinite Sadness of Small Appliances - Glenn Dixon
+This book was gifted to me, by someone who noted that they selected it purely due to the cute cover art. This book was absolutely beautiful and immediately climbed toward the top ranks of my favourite reads of all time. Set in a future where smart home appliances all have some amount of sentience, the story is told from the perspective of a vacuum cleaner robot in the home of an elderly couple. I highly recommend giving this a read if you have the chance.
+
+### Dungeon Crawler Carl - Matt Dinniman
+Technically I read this on the last day of 2025, but the rest of the series was in 2026, so I will count it. This series is fun and over-the-top and captures some of the essence of the experience of playing TTRPGs in book form. One of the comments on the dust cover captures my feelings well: "This series has no goddamn business burying so much depth and emotion and complexity under its bawdy, gory surface, but it does so anyway." I have heard the audiobooks for this series are spectacularly voice-acted, so it has been reaching a wider audience than I would have expected. I hope that the wide readership sparks further curiosity in Table Top gaming. We shall see.
+
+### Alchemised - SenLinYu
+This book is horrifying and yet had me hooked all the way through. I picked it up while walking between the shelves at my library and within a couple of pages had already realised that I would not be able to put it down. The magic system reminded me of that from Full Metal Alchemist and was the first book I have read with something like it. The themes and amount of horror content did not make for a pleasant or relaxing read, but a kind of morbid curiosity drove me to find out what could possibly happen next, especially given the size of the book. Really interesting book, and something a bit different to my usual.
+
+I found out later that the story started its life as a successful Harry Potter fan fiction, 'Manacled', that was essentially rewritten for publication by adapting the copyrighted elements. My concept of fan fiction has been changing with exposure to stories like this and HPMOR, such that I imagine I would enjoy reading more of it.
+
+### Rivers of London - Ben Aaronovitch
+I read the first two books to this series and then put them down. It wasn't that I didn't enjoy them, exactly, but rather that I suddenly felt that the future books were likely to feel samey. On re-reading them and then diving further into the series it turns out my initial assessment was completely wrong. The stories have been interesting and developed in ways that I really did not expect. In hindsight, it was probably that my first reading followed directly on from The Dresden Files, and I was a little tired of the magical detective genre. The Rivers of London is refreshingly British, in our modern world where media from the United States sets a lot of the cultural tone, even in fantasy and sci-fi worlds. I haven't finished the series yet, but will get through most of them before the year officially closes.
+
+### Hybrid Calisthenics - Hampton Liu
+This is the first example I have come across of a system for fitness that includes a system not just for adjusting the difficulty up and down, but for how to know when to do so. It is simple, accessible and scalable, and I really appreciate how helpful it has been. I came across it via the author's YouTube account of the same name: [Hybrid Calisthenics](https://www.youtube.com/@HybridCalisthenics)
+
+Happy reading and see you for next year's update.
+
+## The full 2026 list:
+<div id="w7b9387daab30d6ff0c6c4a986c9e58e9"></div><script type="text/javascript" charset="UTF-8" src="https://www.librarything.com/widget_get.php?userid=Andyfred&theID=w7b9387daab30d6ff0c6c4a986c9e58e9"></script><noscript><a href="https://www.librarything.com/profile/Andyfred">My Library</a> at <a href="https://www.librarything.com">LibraryThing</a></noscript>
